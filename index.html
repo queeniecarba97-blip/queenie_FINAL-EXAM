@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Pages Bookshop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>Little Pages.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#books">Books</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div>
+            <p class="subtitle">WELCOME TO LITTLE PAGES BOOKSHOP</p>
+            <h1>Every book has a story.<br>Find yours here.</h1>
+            <p>Discover affordable books, exciting stories, and new adventures.</p>
+            <a href="#books" class="btn">Browse Books</a>
+        </div>
+    </section>
+
+    <section class="books" id="books">
+        <h2>Our Bestselling Books</h2>
+        <p class="description">Find your next favorite read.</p>
+
+        <div class="book-container">
+
+            <div class="book-card">
+                <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg" alt="The Great Gatsby">
+                <h3>The Great Gatsby</h3>
+                <p>F. Scott Fitzgerald</p>
+                <h4>₱250</h4>
+                <button onclick="orderBook('The Great Gatsby')">Order Now</button>
+            </div>
+
+            <div class="book-card">
+                <img src="https://covers.openlibrary.org/b/id/8228691-L.jpg" alt="Pride and Prejudice">
+                <h3>Pride and Prejudice</h3>
+                <p>Jane Austen</p>
+                <h4>₱280</h4>
+                <button onclick="orderBook('Pride and Prejudice')">Order Now</button>
+            </div>
+
+            <div class="book-card">
+                <img src="https://covers.openlibrary.org/b/id/11153223-L.jpg" alt="The Hobbit">
+                <h3>The Hobbit</h3>
+                <p>J.R.R. Tolkien</p>
+                <h4>₱350</h4>
+                <button onclick="orderBook('The Hobbit')">Order Now</button>
+            </div>
+
+            <div class="book-card">
+                <img src="https://covers.openlibrary.org/b/id/10590366-L.jpg" alt="Alice in Wonderland">
+                <h3>Alice in Wonderland</h3>
+                <p>Lewis Carroll</p>
+                <h4>₱220</h4>
+                <button onclick="orderBook('Alice in Wonderland')">Order Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Our Bookshop</h2>
+        <p>
+            Little Pages is a small local bookstore dedicated to making
+            reading more affordable and enjoyable. We offer different
+            kinds of books for students, book lovers, and everyone
+            who enjoys a good story.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Get in Touch</h2>
+        <p>Have questions or want to order? Contact us!</p>
+        <p>Email: littlepages@gmail.com</p>
+        <p>Facebook: Little Pages Bookshop</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Little Pages Bookshop. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function orderBook(bookName) {
+            alert("You selected " + bookName + "! Please contact us to complete your order.");
+        }
+    </script>
+
+</body>
+</html>
