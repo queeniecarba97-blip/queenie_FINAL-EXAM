@@ -23,6 +23,8 @@ searchToggle.addEventListener("click", () => {
         searchInput.value = "";
         filterBooks("");
     }
+
+    console.log("Hello, world!");
 });
 
 searchInput.addEventListener("input", (event) => {
