@@ -24,7 +24,7 @@ searchToggle.addEventListener("click", () => {
         filterBooks("");
     }
 
-    console.log("Hello, world!");
+    
 });
 
 searchInput.addEventListener("input", (event) => {
