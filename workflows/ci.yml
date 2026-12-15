@@ -4,7 +4,7 @@ name: CI
 on:
   push:
     branches:
-      - dev/Jan_Albert
+      - dev/queenie
       - develop
   pull_request:
     branches:
